@@ -1,0 +1,4 @@
+.env
+.meko-key
+*.key
+node_modules/
